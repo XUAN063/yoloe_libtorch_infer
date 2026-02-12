@@ -1,0 +1,15 @@
+---
+BasedOnStyle: Google
+AccessModifierOffset: -4
+IndentWidth: 4                   # 设置缩进为4个空格
+ColumnLimit: 120
+UseTab: Never                    # 保持使用空格进行缩进而非制表符
+BreakBeforeBraces: Attach         # 控制语句的大括号不换行，必须在同一行
+AllowShortBlocksOnASingleLine: false   # 允许短代码块不换行
+AllowShortCaseLabelsOnASingleLine: true  # 允许短case标签不换行
+AllowShortIfStatementsOnASingleLine: true  # 允许短if语句不换行
+AllowShortLoopsOnASingleLine: true     # 允许短循环不换行
+InsertBraces: true
+SortIncludes: false 
+SpaceBeforeParens: ControlStatements     # 控制语句前的括号前有空格
+SpacesBeforeTrailingComments: 1
